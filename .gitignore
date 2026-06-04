@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+
+# Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Databases
+*.db
+conflictrag.db
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
